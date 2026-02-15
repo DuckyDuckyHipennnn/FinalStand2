@@ -284,7 +284,7 @@ function Library:InitWindow(titleText, accentColor, gradientColor)
 	})
 	local Title = Library:Create("TextLabel", {
 		Parent = TopBar,
-		Text = titleText or "SKIDDED BY <font color=\"rgb(80,140,255)\">ZEALON</font> <font size=\"8\">aslan badut</font>",
+		Text = titleText or "IT'S NOT<font color=\"rgb(80,140,255)\">BULLSHIT</font>thanks ooga booga<font size=\"8\">a</font>",
 		RichText = true,
 		Size = UDim2.new(1, -20, 1, 0),
 		Position = UDim2.new(0, 15, 0, 0),
@@ -1045,7 +1045,7 @@ local function ShowModeSelection()
 	}, 0.5, Enum.EasingStyle.Back, Enum.EasingDirection.Out)
 	local TitleLabel = Library:Create("TextLabel", {
 		Parent = MainFrame,
-		Text = "STRAIGHT <font color=\"rgb(80,140,255)\">BULLSHIT</font>",
+		Text = "IT'S NOT <font color=\"rgb(80,140,255)\">BULLSHIT</font>",
 		RichText = true,
 		Size = UDim2.new(1, 0, 0, 50),
 		Position = UDim2.new(0, 0, 0, 15),
@@ -1194,7 +1194,7 @@ local function ShowModeSelection()
 	end)
 end
 function LoadNormalMode()
-	local Container, ScreenGui = Library:InitWindow("STRAIGHT <font color=\"rgb(80,140,255)\">BULLSHIT</font> <font size=\"8\">by oooga booga</font>", Theme.Accent, Theme.Gradient)
+	local Container, ScreenGui = Library:InitWindow("IT'S NOT <font color=\"rgb(80,140,255)\">BULLSHIT</font> <font size=\"8\">thanks ooga booga</font>", Theme.Accent, Theme.Gradient)
 	Library:Section(Container, "Aim Configgy")
 	Library:Toggle(Container, "Silent Aim", getgenv().AimSettings.Enabled, function(val)
 		getgenv().AimSettings.Enabled = val
